@@ -1,16 +1,20 @@
-## Hi there 👋
+# Mahmoud Saeed
 
-<!--
-**mahmoudsaid-dev/mahmoudsaid-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer from Egypt. I build fast, responsive websites with HTML, CSS, JavaScript and Tailwind CSS.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5
+- CSS3
+- JavaScript
+- Tailwind CSS
+
+## Live projects
+
+- **[Zeko Power](https://zekopower.vercel.app/)** - sportswear and gym gear online store, Arabic RTL interface with product catalog and categories
+- **[Elsafy Store](https://elsafy-store.vercel.app/)** - iPhone case store with model picker and custom design printing
+
+## Contact
+
+- Email: mahmoudsaid552005@gmail.com
+- Location: Zagazig, Sharqia, Egypt
