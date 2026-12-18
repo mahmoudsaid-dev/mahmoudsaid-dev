@@ -12,7 +12,7 @@ Front-end developer from Egypt. I build fast, responsive websites with HTML, CSS
 ## Live projects
 
 - **[Zeko Power](https://zekopower.vercel.app/)** - sportswear and gym gear online store, Arabic RTL interface with product catalog and categories
-- **[Elsafy Store](https://elsafy-store.vercel.app/)** - iPhone case store with model picker and custom design printing
+- **[Elsafy Store — الصافي ستور](https://elsafy-store.vercel.app/)** - Arabic RTL iPhone case store: pick your iPhone model, print your own photo or name on the case, and order on WhatsApp
 - **[Barmajha](https://barmajha.vercel.app/)** - Arabic RTL learning platform for programming students, with lessons, quizzes and exams
 
 ## Contact
