@@ -22,6 +22,7 @@ Owner and developer of **[Barmajha (برمجها بحرفنة)](https://barmajha
 - **[الصافي ستور — Elsafy Store](https://elsafy-store.vercel.app)** — phone-case and accessories store: catalogue with prices, phone-model picker, custom design preview, WhatsApp orders
 - **[Zeko Power](https://zekopower.vercel.app/)** — sportswear and gym gear online store, Arabic RTL interface with product catalogue
 
+- **[فيس إي دي ستور — Face ID Store](https://faceid-store.vercel.app)** — متجر موبايلات وإكسسوارات: أقسام وعربة تسوق وصفحات منتجات، لوحة إدارة كاملة، والطلبات على واتساب
 ## Contact
 
 - Email: mahmoudsaid552005@gmail.com
